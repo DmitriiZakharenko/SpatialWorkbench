@@ -1,0 +1,81 @@
+# ── R artefacts ───────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user/
+.Rproj.user
+
+# ── renv ──────────────────────────────────────────────────────────────────────
+renv/library/
+renv/staging/
+renv/python/
+renv/.cache/
+
+# ── Shiny / rsconnect (local deploy only — not shared on GitHub) ─────────────
+rsconnect/
+manifest.json
+.rscignore
+deploy.R
+
+# ── Deploy / Docker / dev scripts (keep locally, omit from public repo) ─────
+docs/DEPLOYMENT.md
+docs/SHINYAPPS_FIRST_DEPLOY.md
+docs/SUBMISSION.md
+scripts/
+tests/
+Dockerfile
+docker-compose.yml
+shiny-server.conf
+
+# ── GitHub CI / issue templates (optional local use) ─────────────────────────
+.github/
+
+# ── Data files (never commit large binaries) ──────────────────────────────────
+data/demo/*.rds
+data/demo/*.h5
+data/demo/*.h5ad
+data/demo/*.tar.gz
+data/demo/*.tif
+data/demo/*.tiff
+data/demo/*.png
+data/demo/*.jpg
+
+# ── Temp / cache ──────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.cache
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Linux ─────────────────────────────────────────────────────────────────────
+*~
+
+# ── R package build artefacts ─────────────────────────────────────────────────
+*.tar.gz
+*.Rcheck/
+man/*.Rd
+NAMESPACE
+
+# ── Screenshots / media (add manually with git add -f) ────────────────────────
+docs/screenshots/*.png
+docs/screenshots/*.gif
+docs/screenshots/*.mp4
+
+# ── Secrets / environment ─────────────────────────────────────────────────────
+.env
+.env.local
+*.pem
+*.key

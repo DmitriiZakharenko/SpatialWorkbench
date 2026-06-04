@@ -1,0 +1,265 @@
+/* ============================================================================
+   custom.css — SpatialWorkbench custom styles
+   ============================================================================ */
+
+/* ── Base overrides ──────────────────────────────────────────────────────── */
+
+:root {
+  --ss-primary:     #2C7BB6;
+  --ss-secondary:   #5A6C7A;
+  --ss-success:     #27AE60;
+  --ss-warning:     #F39C12;
+  --ss-danger:      #E74C3C;
+  --ss-bg:          #F8F9FA;
+  --ss-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  --ss-border:      rgba(0, 0, 0, 0.08);
+  --ss-radius:      0.5rem;
+}
+
+body {
+  background-color: var(--ss-bg);
+  font-size: 0.92rem;
+}
+
+/* ── Navbar ─────────────────────────────────────────────────────────────── */
+
+.navbar {
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12);
+  z-index: 1040;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  font-size: 1.1rem;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────── */
+
+.card {
+  border:     none !important;
+  box-shadow: var(--ss-card-shadow);
+  border-radius: var(--ss-radius) !important;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  background-color: white;
+  border-bottom: 1px solid var(--ss-border);
+  font-weight: 600;
+  padding: 0.75rem 1.1rem;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────────────────── */
+
+.bslib-sidebar-layout > .sidebar {
+  background-color: white;
+  border-right: 1px solid var(--ss-border) !important;
+  box-shadow: none;
+}
+
+.bslib-sidebar-layout > .sidebar .sidebar-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ss-secondary);
+}
+
+/* ── Stat cards ──────────────────────────────────────────────────────────── */
+
+.stat-card-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.stat-card-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--bs-secondary);
+}
+
+/* ── Plot containers ─────────────────────────────────────────────────────── */
+
+.plot-container,
+.js-plotly-plot {
+  border-radius: var(--ss-radius);
+}
+
+.shiny-plot-output {
+  min-height: 200px;
+}
+
+/* ── Loading spinners ────────────────────────────────────────────────────── */
+
+.shinycssloaders-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+/* ── Accordion ───────────────────────────────────────────────────────────── */
+
+.accordion-button {
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(44, 123, 182, 0.06);
+  color: var(--ss-primary);
+}
+
+.accordion-button::after {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+/* ── Form controls ───────────────────────────────────────────────────────── */
+
+.form-control,
+.form-select {
+  font-size: 0.875rem;
+  border-radius: 0.4rem;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: #333;
+}
+
+/* ── Badges ──────────────────────────────────────────────────────────────── */
+
+.badge {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* ── DataTables ──────────────────────────────────────────────────────────── */
+
+.dataTable thead th {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background-color: #F5F7FA;
+  border-bottom: 2px solid var(--ss-border);
+}
+
+.dataTable td {
+  font-size: 0.82rem;
+}
+
+/* ── Waiter overlay ──────────────────────────────────────────────────────── */
+
+#waiter-overlay {
+  background: linear-gradient(135deg, #2C7BB6 0%, #1A4A7A 100%) !important;
+}
+
+/* ── Colour bar legend ───────────────────────────────────────────────────── */
+
+.colorbar-legend {
+  font-size: 0.75rem;
+}
+
+/* ── Navigation pills ────────────────────────────────────────────────────── */
+
+.nav-pills .nav-link {
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.75rem;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--ss-primary);
+}
+
+/* ── Tab content ─────────────────────────────────────────────────────────── */
+
+.tab-content {
+  padding: 0;
+}
+
+/* ── Responsive tweaks ───────────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .stat-card-value {
+    font-size: 1.4rem;
+  }
+
+  .bslib-sidebar-layout > .sidebar {
+    width: 100% !important;
+  }
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C0C8D0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A0AAB4;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────────────────── */
+
+.tooltip-inner {
+  max-width: 280px;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+/* ── Empty state ─────────────────────────────────────────────────────────── */
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  color: #9AA5B1;
+}
+
+.empty-state h5 {
+  color: #6B7280;
+}
+
+/* ── Action buttons ──────────────────────────────────────────────────────── */
+
+.btn {
+  font-weight: 500;
+  border-radius: 0.4rem;
+  font-size: 0.875rem;
+  transition: all 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--ss-primary);
+  border-color: var(--ss-primary);
+}
+
+.btn-primary:hover {
+  background-color: #1A5C8A;
+  border-color: #1A5C8A;
+}

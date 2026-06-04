@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 28" fill="none">
+  <!-- Hexagon icon representing a spatial spot -->
+  <polygon points="14,2 24,8 24,20 14,26 4,20 4,8"
+           fill="none" stroke="#2C7BB6" stroke-width="2.2"/>
+  <!-- Inner dots representing spots -->
+  <circle cx="14" cy="14" r="2.5" fill="#2C7BB6"/>
+  <circle cx="9"  cy="11" r="1.5" fill="#5BA8D4"/>
+  <circle cx="19" cy="11" r="1.5" fill="#5BA8D4"/>
+  <circle cx="9"  cy="17" r="1.5" fill="#5BA8D4"/>
+  <circle cx="19" cy="17" r="1.5" fill="#5BA8D4"/>
+  <!-- App name text -->
+  <text x="30" y="19" font-family="Inter, Arial, sans-serif"
+        font-size="13" font-weight="700" fill="#1A3A52"
+        letter-spacing="-0.3">Spatial</text>
+  <text x="80" y="19" font-family="Inter, Arial, sans-serif"
+        font-size="13" font-weight="400" fill="#2C7BB6"
+        letter-spacing="-0.3">Scope</text>
+</svg>
