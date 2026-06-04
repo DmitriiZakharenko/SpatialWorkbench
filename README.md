@@ -13,7 +13,6 @@
 ## Contents
 
 - [Overview](#overview)
-- [Author](#author)
 - [Quick start](#quick-start)
 - [Installation](#installation)
 - [Typical workflow](#typical-workflow)
@@ -27,6 +26,7 @@
 - [Documentation](#documentation)
 - [Troubleshooting](#troubleshooting)
 - [Acknowledgements](#acknowledgements)
+- [Key references](#key-references)
 - [Contact & license](#contact--license)
 
 ---
@@ -38,14 +38,6 @@ SpatialWorkbench wraps common R packages (Shiny, plotly, ggplot2, Matrix, option
 The app targets **10x Visium–style** spot data first. Other formats (CSV/MTX, Seurat/SPE RDS, optional AnnData) are supported where noted below.
 
 **Version:** 0.1.0
-
----
-
-## Author
-
-**Dmitrii Zakharenko** · University of Freiburg · dmitrii.zakharenko@uniklinik-freiburg.de
-
-Built as a modular Shiny front-end around `data_manager` and `patch_active()` (`app.R`, `global.R`, `R/modules/`, `R/utils/`). Demo dataset: public [10x Visium](https://www.10xgenomics.com/) mouse brain (CC BY 4.0). AI-assisted edits are summarised in [docs/AI_PROMPTS_LOG.md](docs/AI_PROMPTS_LOG.md).
 
 ---
 
@@ -261,6 +253,20 @@ In the app: **Data → Demo → Load Demo Dataset** (~30 s first time).
 ## Acknowledgements
 
 Built with [Shiny](https://shiny.posit.co/), [bslib](https://rstudio.github.io/bslib/), [plotly](https://plotly.com/r/), [ggplot2](https://ggplot2.tidyverse.org/), [leaflet](https://rstudio.github.io/leaflet/), [Seurat](https://satijalab.org/seurat/) / [SpatialExperiment](https://bioconductor.org/packages/SpatialExperiment) (local loaders), [spdep](https://r-spatial.github.io/spdep/) / [igraph](https://igraph.org/) (Louvain), and [10x Genomics](https://www.10xgenomics.com/) public Visium data for the demo.
+
+## Key references
+
+The same list appears in the app under **About → Key References**.
+
+1. Ståhl, P.L. et al. (2016). *Visualization and analysis of gene expression in tissue sections by spatial transcriptomics.* Science, 353(6294), 78–82. [DOI: 10.1126/science.aaf2403](https://doi.org/10.1126/science.aaf2403)
+2. Hao, Y. et al. (2024). *Dictionary learning for integrative, multimodal and scalable single-cell analysis.* Nature Biotechnology. [DOI: 10.1038/s41587-023-01767-y](https://doi.org/10.1038/s41587-023-01767-y) (Seurat v5)
+3. Dries, R. et al. (2021). *Giotto: a toolbox for integrative analysis and visualization of spatial expression data.* Genome Biology, 22, 78. [DOI: 10.1186/s13059-021-02286-2](https://doi.org/10.1186/s13059-021-02286-2)
+4. Palla, G. et al. (2022). *Squidpy: a scalable framework for spatial omics analysis.* Nature Methods, 19, 171–178. [DOI: 10.1038/s41592-021-01358-2](https://doi.org/10.1038/s41592-021-01358-2)
+5. Keller, M.S. et al. (2021). *Vitessce: a framework for integrative visualization and exploration of high-dimensional biomolecular data.* OSF Preprints. [DOI: 10.31219/osf.io/y8thv](https://doi.org/10.31219/osf.io/y8thv)
+6. Moses, L. & Pachter, L. (2022). *Museum of spatial transcriptomics.* Nature Methods, 19, 534–546. [DOI: 10.1038/s41592-022-01409-2](https://doi.org/10.1038/s41592-022-01409-2)
+7. Lohoff, T. et al. (2022). *Integration of spatial and single-cell transcriptomic data elucidates mouse organogenesis.* Nature Biotechnology, 40, 74–85. [DOI: 10.1038/s41587-021-01006-2](https://doi.org/10.1038/s41587-021-01006-2)
+8. Vandereyken, K. et al. (2023). *Methods and applications for single-cell and spatial multi-omics.* Nature Reviews Genetics, 24, 494–515. [DOI: 10.1038/s41576-023-00580-2](https://doi.org/10.1038/s41576-023-00580-2)
+9. Tanevski, J. et al. (2022). *Explainable multiview framework for dissecting spatial relationships from highly multiplexed data.* Genome Biology, 23, 97. [DOI: 10.1186/s13059-022-02663-5](https://doi.org/10.1186/s13059-022-02663-5) (LIANA+)
 
 ---
 
